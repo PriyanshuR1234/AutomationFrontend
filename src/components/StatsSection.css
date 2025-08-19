@@ -1,0 +1,158 @@
+.stats-section {
+  background: linear-gradient(to bottom, #f8f9ff, #fff);
+  padding: 60px 20px 40px;
+  text-align: center;
+}
+.stats-container {
+  display: flex;
+  justify-content: center;
+  gap: 64px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 140px;
+  margin: 12px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(108,71,255,0.08);
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-icon {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+.stat-value {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.star-rating {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.star {
+  color: #ffcc00;
+  font-size: 1.5rem;
+  margin: 0 -1px;
+}
+
+.star.half {
+  position: relative;
+  overflow: hidden;
+  color: #e0e0e0;
+}
+
+.star.half::before {
+  content: '★';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 50%;
+  overflow: hidden;
+  color: #ffcc00;
+}
+
+.stat-label {
+  color: #6c47ff;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+  .stats-container {
+    gap: 40px;
+  }
+  
+  .stat-card {
+    min-width: 130px;
+  }
+  
+  .stat-value {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-section {
+    padding: 40px 15px 30px;
+  }
+  
+  .stats-container {
+    gap: 16px;
+  }
+  
+  .stat-card {
+    min-width: 120px;
+    padding: 15px;
+    margin: 8px;
+  }
+  
+  .stat-icon {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+  }
+  
+  .stat-value {
+    font-size: 2.2rem;
+    margin-bottom: 6px;
+  }
+  
+  .star {
+    font-size: 1.2rem;
+  }
+  
+  .stat-label {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-section {
+    padding: 30px 12px 20px;
+  }
+  
+  .stats-container {
+    gap: 12px;
+  }
+  
+  .stat-card {
+    min-width: 110px;
+    padding: 12px;
+    margin: 6px;
+  }
+  
+  .stat-icon {
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+  }
+  
+  .stat-value {
+    font-size: 1.8rem;
+    margin-bottom: 4px;
+  }
+  
+  .star {
+    font-size: 1rem;
+  }
+  
+  .stat-label {
+    font-size: 0.85rem;
+  }
+}

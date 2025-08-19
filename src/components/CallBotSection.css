@@ -1,0 +1,147 @@
+.callbot-section {
+  background: #f8f9ff;
+  padding: 60px 20px;
+  margin-top: -20px;
+}
+
+.callbot-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+  gap: 40px;
+}
+
+.callbot-image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.callbot-image {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(108, 71, 255, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.callbot-image:hover {
+  transform: scale(1.05);
+}
+
+.callbot-content {
+  flex: 1;
+  padding: 20px;
+}
+
+.callbot-content h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 16px;
+}
+
+.callbot-content p {
+  font-size: 1.15rem;
+  color: #555;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.try-now-btn {
+  font-size: 1.1rem;
+  padding: 12px 32px;
+  background: #6c47ff;
+  color: #fff;
+  border: none;
+  border-radius: 32px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(108,71,255,0.08);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.try-now-btn:hover {
+  background: #4b2fcf;
+  transform: translateY(-2px);
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+  .callbot-content h2 {
+    font-size: 2rem;
+  }
+  
+  .callbot-content p {
+    font-size: 1.1rem;
+  }
+  
+  .callbot-image {
+    width: 260px;
+    height: 260px;
+  }
+}
+
+@media (max-width: 768px) {
+  .callbot-section {
+    padding: 40px 15px;
+  }
+  
+  .callbot-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  
+  .callbot-image {
+    width: 220px;
+    height: 220px;
+    margin-bottom: 10px;
+  }
+  
+  .callbot-content {
+    padding: 10px;
+  }
+  
+  .callbot-content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+  }
+  
+  .callbot-content p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+  
+  .try-now-btn {
+    padding: 10px 28px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .callbot-section {
+    padding: 30px 12px;
+  }
+  
+  .callbot-image {
+    width: 180px;
+    height: 180px;
+  }
+  
+  .callbot-content h2 {
+    font-size: 1.6rem;
+  }
+  
+  .callbot-content p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  
+  .try-now-btn {
+    padding: 8px 24px;
+    font-size: 0.95rem;
+  }
+}

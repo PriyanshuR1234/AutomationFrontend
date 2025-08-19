@@ -1,0 +1,218 @@
+.call-page-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* AI Frame Video Container */
+.ai-video-container {
+  margin-top: 200px;
+  position: center;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 300px;
+  height: 300px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.ai-frame-video {
+  margin-left: 0px;
+  width: 620px;
+  height: 850px;
+  object-fit: contain;
+  border-radius: 50%;
+  opacity: 0.8;
+  filter: drop-shadow(0 0 20px rgba(0, 255, 255, 0.5));
+}
+
+.call-page-container h1 {
+  margin-left: 30px;
+  margin-top: 220px;
+  color: white;
+  
+  margin-bottom: 0.5rem;
+  font-size: 1 rem;
+  z-index: 10;
+}
+
+/* Infinite Loop Moving Elements */
+.moving-elements-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.moving-element {
+  position: absolute;
+  font-size: 2rem;
+  animation-duration: 8s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.element-1 {
+  top: 10%;
+  left: -10%;
+  animation-name: moveRight;
+  animation-delay: 0s;
+}
+
+.element-2 {
+  top: 20%;
+  right: -10%;
+  animation-name: moveLeft;
+  animation-delay: 1s;
+}
+
+.element-3 {
+  top: 30%;
+  left: -10%;
+  animation-name: moveRight;
+  animation-delay: 2s;
+}
+
+.element-4 {
+  top: 40%;
+  right: -10%;
+  animation-name: moveLeft;
+  animation-delay: 3s;
+}
+
+.element-5 {
+  top: 50%;
+  left: -10%;
+  animation-name: moveRight;
+  animation-delay: 4s;
+}
+
+.element-6 {
+  top: 60%;
+  right: -10%;
+  animation-name: moveLeft;
+  animation-delay: 5s;
+}
+
+.element-7 {
+  top: 70%;
+  left: -10%;
+  animation-name: moveRight;
+  animation-delay: 6s;
+}
+
+.element-8 {
+  top: 80%;
+  right: -10%;
+  animation-name: moveLeft;
+  animation-delay: 7s;
+}
+
+@keyframes moveRight {
+  0% {
+    transform: translateX(-100px) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(calc(100vw + 100px)) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes moveLeft {
+  0% {
+    transform: translateX(100px) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(calc(-100vw - 100px)) rotate(-360deg);
+    opacity: 0;
+  }
+}
+
+.call-status {
+  color: white;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  text-align: center;
+  z-index: 10;
+}
+
+.error-message {
+  color: #ff6b6b;
+}
+
+.call-buttons {
+  display: flex;
+  gap: 3rem;
+  z-index: 10;
+  margin-bottom: 2rem;
+}
+
+.stop-button, .end-button {
+  margin-top: 50px;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-size: 1.2rem;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.stop-button {
+  border: 9px solid #FFC107;
+  margin-left: 20px;
+  background-color: #FFC107;
+  color: #333;
+}
+
+.end-button {
+  border: 9px solid #F44336;
+  margin-left: 80px;
+  background-color: #F44336;
+  color: white;
+}
+
+.stop-button:hover {
+  background-color: #FFD54F;
+  transform: scale(1.05);
+}
+
+.end-button:hover {
+  background-color: #EF5350;
+  transform: scale(1.05);
+}
+
+.stop-button:disabled {
+  background-color: #ccc;
+  color: #666;
+  cursor: not-allowed;
+  transform: none;
+}
